@@ -1,0 +1,17 @@
+package Level.loops.while_loop;
+
+import java.util.Scanner;
+
+public class rev_num {
+    public static void main(String[] args) {
+        Scanner input=new Scanner(System.in);
+        int n=input.nextInt();
+        int i=input.nextInt();
+        while(n>=i){
+            System.out.println(n);
+            n--;
+        }
+        input.close();
+    }
+    
+}
